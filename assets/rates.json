@@ -6,23 +6,23 @@
   "items": [
     {
       "label": "30YR Fixed",
-      "value": "7.41%",
-      "change": "+0.10%"
+      "value": "7.45%",
+      "change": "+0.04%"
     },
     {
       "label": "15YR Fixed",
-      "value": "6.96%",
-      "change": "+0.01%"
+      "value": "7.00%",
+      "change": "+0.04%"
     },
     {
       "label": "UMBS 30YR 6.0",
-      "value": "99.00",
-      "change": "-0.02"
+      "value": "99.06",
+      "change": "+0.04"
     },
     {
       "label": "10 Year Treasury",
-      "value": "5.065",
-      "change": "-0.005"
+      "value": "5.067",
+      "change": "-0.003"
     }
   ]
 }
