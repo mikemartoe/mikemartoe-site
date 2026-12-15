@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "note": null,
   "source": "Mortgage News Daily",
   "source_url": "https://www.mortgagenewsdaily.com/mortgage-rates",
@@ -7,22 +7,22 @@
     {
       "label": "30YR Fixed",
       "value": "7.25%",
-      "change": "-0.08%"
+      "change": "+0.00%"
     },
     {
       "label": "15YR Fixed",
       "value": "6.87%",
-      "change": "-0.07%"
+      "change": "+0.00%"
     },
     {
       "label": "UMBS 30YR 6.0",
-      "value": "99.65",
-      "change": "+0.12"
+      "value": "99.77",
+      "change": "-0.07"
     },
     {
       "label": "10 Year Treasury",
-      "value": "4.894",
-      "change": "-0.014"
+      "value": "4.868",
+      "change": "+0.023"
     }
   ]
 }
