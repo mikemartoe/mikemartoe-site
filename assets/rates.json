@@ -16,13 +16,13 @@
     },
     {
       "label": "UMBS 30YR 6.0",
-      "value": "99.16",
-      "change": "+0.02"
+      "value": "99.13",
+      "change": "-0.01"
     },
     {
       "label": "10 Year Treasury",
-      "value": "5.014",
-      "change": "-0.001"
+      "value": "5.019",
+      "change": "+0.005"
     }
   ]
 }
